@@ -3,7 +3,7 @@ This mission template is intended to be used by players wanting to run a private
 This is a list of the basic features provided by the template (click on the links for more info):
 * Compatibility with most ARMA maps through randomized [[starting positions|Spawning]]
 * Support for zeus-placed [[respawn markers|Spawning]]
-* Mission customization through a set of [[Parameters]] including:
+* Mission customization through [[Parameters]]
   * Optional integration with XMed
   * Settings for start time + weather
   * Settings for determining Greenfor friendlyness
