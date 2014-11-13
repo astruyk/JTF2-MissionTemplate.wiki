@@ -11,4 +11,4 @@ This is a list of the basic features provided by the template (click on the link
   * Optional support for starting players with 'Empty' or 'Normal' loadouts for their class
   * Optional support for allowing users to join other groups on the fly, or lock them to their starting groups
 * Integrated IgiLoad for logistics
-* Ingetrated VAS and ASOR Gear Selector with custom blacklists
+* Ingetrated [[VAS and ASOR Gear Selector]] with custom blacklists
