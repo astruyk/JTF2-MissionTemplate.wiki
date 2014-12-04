@@ -4,11 +4,4 @@ This is a list of the basic features provided by the template (click on the link
 * Compatibility with most ARMA maps through randomized [[starting positions|Spawning]]
 * Support for zeus-placed [[respawn markers|Spawning]]
 * Mission customization through [[Parameters]]
-  * Optional integration with XMed
-  * Settings for start time + weather
-  * Settings for determining Greenfor friendlyness
-  * Optional support for automatically adding Laser Designators to Hellcats
-  * Optional support for starting players with 'Empty' or 'Normal' loadouts for their class
-  * Optional support for allowing users to join other groups on the fly, or lock them to their starting groups
-  * Integrated IgiLoad for logistics
 * Ingetrated [[VAS and ASOR Gear Selector]] with custom blacklists
