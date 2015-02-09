@@ -2,10 +2,15 @@
 This mission template is intended to be used by players wanting to run a private GM'd mission. That is, it is not a specific mission but a general template where Zeus or MCC missions can be run. It can also be used as a basis for specific maps if you desire by merging it with another map.
 
 This is a list of the basic features provided by the template (click on the links for more info):
-* Compatibility with most ARMA maps through randomized starting positions
+* Compatibility with most ARMA maps through randomized starting positions (See FAQ for running on other maps)
 * Support for zeus-placed respawn markers (to give players more choice in spawn position)
-* A set of mission parameters to customize the behaviour of various systems
-* Ingetrated VAS and ASOR Gear Selector weapon boxes with custom blacklists
+* A set of mission parameters to customize the behaviour of various systems including
+  * Starting equipment
+  * Medical system settings
+* Integrated scripts with custom weapon boxes:
+  * VAS: http://www.armaholic.com/page.php?id=19134
+  * ASOR Gear Selector: http://www.armaholic.com/page.php?id=26181
+* Integrated script to allow players to set their veiw-disance on the fly
 
 # Downloading the template
 You can always get the latest release [Here](https://github.com/astruyk/JTF2-MissionTemplate/releases)
