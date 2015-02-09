@@ -1,9 +1,21 @@
+# About the template
 This mission template is intended to be used by players wanting to run a private GM'd mission. That is, it is not a specific mission but a general template where Zeus or MCC missions can be run. It can also be used as a basis for specific maps if you desire by merging it with another map.
 
 This is a list of the basic features provided by the template (click on the links for more info):
-* Compatibility with most ARMA maps through randomized [[starting positions|Spawning]]
-* Support for zeus-placed [[respawn markers|Spawning]]
-* Mission customization through [[Parameters]]
-* Ingetrated [[VAS and ASOR Gear Selector]] with custom blacklists
+* Compatibility with most ARMA maps through randomized starting positions
+* Support for zeus-placed respawn markers (to give players more choice in spawn position)
+* A set of mission parameters to customize the behaviour of various systems
+* Ingetrated VAS and ASOR Gear Selector weapon boxes with custom blacklists
 
+# Downloading the template
 You can always get the latest release [Here](https://github.com/astruyk/JTF2-MissionTemplate/releases)
+
+A version is available for each map that is currently supported along with a .ZIP file of the source code at the time of the current release.
+
+## How do I use this on other maps?
+The mission is setup so that there is no map-specific information. To use it on another map just do the following:
+* Download any one of the files from the [Latest Release](https://github.com/astruyk/JTF2-MissionTemplate/releases)
+* Put that file in your `MpMissions` folder in your ARMA directory (or your profile directory, either will work)
+* Rename the mapname portion of the map to match the extension for the map you want to play on. For example `JTF2_Dynamic_Missions.Altis.pbo` would become `JTF2_Dynamic_Missions.SomeMap.pbo`.
+  * The name you want can be determined by creating a new mission in the edtor and then saving it (the contents don't matter). A folder containing the correct name should show up in your `Missions` folder in your profile directory. For example if you saved it as `Foo` you'd get `Foo.SomeMap` as the folder, the `SomeMap` bit is the part you want.
+* Start a new MP mission locally and it should show up when you select the custom map
