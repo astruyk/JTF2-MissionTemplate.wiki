@@ -26,3 +26,14 @@ The mission is setup so that there is no map-specific information. To use it on 
 * Rename the mapname portion of the map to match the extension for the map you want to play on. For example `JTF2_Dynamic_Missions.Altis.pbo` would become `JTF2_Dynamic_Missions.SomeMap.pbo`.
   * The name you want can be determined by creating a new mission in the edtor and then saving it (the contents don't matter). A folder containing the correct name should show up in your `Missions` folder in your profile directory. For example if you saved it as `Foo` you'd get `Foo.SomeMap` as the folder, the `SomeMap` bit is the part you want.
 * Start a new MP mission locally and it should show up when you select the custom map
+
+## I have a complicated mission in mind, how can I work on things ahead of time?
+For small missions it's generally good enough to just build them on-the-fly in Zeus while the players are getting kitted out at the beginning of the mission. Generally if you can setup your mission within 10-15 minutes this is a good fit. You can use Zeus tools like Ares' Save/Load feature or compositions to quickly build bases so all you have to do is place down the appropriate enemy units and markers.
+
+If you're building things on-the-fly, here are some things to keep in mind:
+* Try to keep the missions simple and contained.
+* Don't be afraid to start the mission before you are done placing everything.
+* Don't be afraid to lie to the players (within reason)
+* Scale your missions to the number of players
+
+If you have a larger mission (generally, if you have large custom bases, sequences of objectives, or lots of ambient AI that need special waypoints) then it might be a good idea to setup a [[seperate mission based on the template|Building Missions]].
