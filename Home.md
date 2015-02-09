@@ -12,6 +12,8 @@ You can always get the latest release [Here](https://github.com/astruyk/JTF2-Mis
 
 A version is available for each map that is currently supported along with a .ZIP file of the source code at the time of the current release.
 
+# F.A.Q
+
 ## How do I use this on other maps?
 The mission is setup so that there is no map-specific information. To use it on another map just do the following:
 * Download any one of the files from the [Latest Release](https://github.com/astruyk/JTF2-MissionTemplate/releases)
