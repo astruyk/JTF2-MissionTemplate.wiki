@@ -1,15 +1,10 @@
 # About the template
-This mission template is intended to be used by players wanting to run a private GM'd mission. That is, it is not a specific mission but a general template where Zeus or MCC missions can be run. It can also be used as a basis for specific maps if you desire by merging it with another map.
+This mission template is intended to be used by players wanting to run a private GM'd mission - it is not a specific mission but a general template where Zeus can run things.
 
-This is a list of the basic features provided by the template (click on the links for more info):
-* Compatibility with most ARMA maps through randomized starting positions (See FAQ for running on other maps)
+This is a list of the basic features provided by the template:
+* Compatibility with most ARMA maps through randomized starting positions based on map dimensions. Simply renaming the mission file should be enough to run on any map. Downloads are provided with each release for common maps.
 * Support for zeus-placed respawn markers (to give players more choice in spawn position)
-* A set of mission parameters to customize the behaviour of various systems including
-  * Starting equipment
-  * Medical system settings
-* Integrated scripts with custom weapon boxes:
-  * VAS: http://www.armaholic.com/page.php?id=19134
-  * ASOR Gear Selector: http://www.armaholic.com/page.php?id=26181
+* Support for ACE3 basic and advanced medical systems (configurable through a mission parameter)
 * Integrated script to allow players to set their veiw-disance on the fly
 
 # Downloading the template
