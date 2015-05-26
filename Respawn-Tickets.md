@@ -1,4 +1,4 @@
-As of V.2.0.0 there is a respawn ticket feature in the template. This works a little differently than most 'vanilla' ticket systems that you may be used to.
+As of V.2.0.0 there is a respawn ticket feature in the template. This works a little differently than most 'vanilla' ticket systems that you may be used to. The basics are laid out here.
 
 # Each player has their own _personal_ respawn tickets.
 * When you spawn a hint will show your remaining ticket count.
