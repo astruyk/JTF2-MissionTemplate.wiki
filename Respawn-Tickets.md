@@ -7,12 +7,13 @@ As of V.2.0.0 there is a respawn ticket feature in the template. This works a li
 * Tickets are tied to the player - not the slot they are logged into and not the side they are currently playing.
 * If you run out of tickets you cannot simply switch to a different slot to get more.
 
-# If you run out of tickets, you spawn as a civilian spectator
+# If you run out of tickets, you spawn as a 'civilian spectator'
 * The kinds of equipment you can use are extremely limited:
   * You cannot equip a radio.
   * You cannot ride in vehicles.
   * You cannot equip weapons, vests, helmets, or backpacks.
   * You are given civilian clothes instead of fatigues.
+* You are still on Blufor as far as the game is concerned, but AI will not engage you
 * You are given access to a 'Spectator Camera' in the action menu that you can use to watch the people in the mission still underway.
 * You are free to move around the base and interact with other spectators or friendlies in the area using direct chat.
 
