@@ -1,7 +1,5 @@
 As of V.2.0.0 there is a respawn ticket feature in the template. This works a little differently than most 'vanilla' ticket systems that you may be used to.
 
-# The basics
-
 * Each player has their own _personal_ respawn tickets.
   * These are tied to the player, not the slot they are logged into, and not the side they are currently playing.
   * This means that if you run out of tickets you cannot simply switch to a different slot to get more.
